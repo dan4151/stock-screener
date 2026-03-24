@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1d23;
+  color: #e2e8f0;
+  font-family: 'DM Sans', Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', 'DM Mono', monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1d23;
+}
+::-webkit-scrollbar-thumb {
+  background: #323845;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3d4455;
+}
+
+/* Score color classes */
+.score-high { color: #00e89d; }
+.score-mid { color: #ffd866; }
+.score-low { color: #ff4d6a; }
+
+.score-bar-high { background: #00e89d; }
+.score-bar-mid { background: #ffd866; }
+.score-bar-low { background: #ff4d6a; }
+
+/* Transitions */
+.transition-fast {
+  transition: all 0.15s ease;
+}
